@@ -1,0 +1,22 @@
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary files
+tmp/
+*.tmp
+*.log
+
+# Sensitive material
+.env
+*.har
+cookies.txt
+session.txt
+secrets.*
+
+# Burp Suite project files can become large and may contain sensitive traffic.
+*.burp
+*.burp2
+
